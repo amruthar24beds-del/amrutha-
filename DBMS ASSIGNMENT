@@ -1,0 +1,49 @@
+Tables-
+Employee table:
+
+EMPID    NAME    SALARY    DEPTID
+1        ASHA    70000     DEP1
+2        ABHI    30000     DEP2
+3        AKSHAY  50000     DEP1
+4        ANI     45000     DEP4  
+
+Department table:
+DEPTID     DEPTNAME    LOCATION
+ DEP1       HR          HUBLI
+ DEP2       IT          MUMBAI
+ DEP3       FINANACE    MYSORE
+
+Relational algebra expressions
+
+1.Employees with salary>50000
+π NAME,SALARY(σ SALARY>50000(Employee))
+NAME   SALARY
+ASHA   70000
+2.Employeees with salary<50000
+π NAME,SALARY(σ SALARY<50000(Employee))
+NAME    SALARY
+ABHI    30000
+ANI     45000
+3.Employees in DEpartment  DEP1
+π NAME(σ DEPTID='DEP1'(Employee))
+NAME
+ASHA 
+AKSHAY
+4.Employees with salary>=45000
+π NAME(σ SALARY>=45000(EMPLOYEE))
+NAME
+ASHA    70000    
+AKSHAY  50000 
+ANI     45000   
+5.NAMES OF ALL Employees
+π NAME(Employee)
+NAME   
+ASHA   
+ABHI    
+AKSHAY
+ANI  
+
+
+
+
+
